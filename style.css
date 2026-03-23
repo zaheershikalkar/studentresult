@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+/* Login Page */
+.login-container {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.login-box {
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.login-box input,
+.login-box select {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: #0a74e3;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #0a74e3;
+    position: fixed;
+    padding: 20px;
+    color: white;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+.sidebar a.active {
+    font-weight: bold;
+}
+
+/* Main Content */
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px #ccc;
+    text-align: center;
+}
+
+/* Table */
+table {
+    width: 100%;
+    background: white;
+    margin-top: 20px;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+table th {
+    background: #0a74e3;
+    color: white;
+}
+
+/* Buttons */
+.btn {
+    padding: 6px 10px;
+    background: #0a74e3;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Form box */
+.form-box {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px #ccc;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background: #0a74e3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.profile {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
